@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Instruments · NGenuity Lab</title>
+<meta name="description" content="Self-driving labs for materials science. The NGenuity Lab at NTU School of Materials Science &amp; Engineering, led by Asst Prof Leonard Ng Wei Tat.">
+<meta property="og:title" content="Instruments · NGenuity Lab">
+<meta property="og:description" content="Self-driving labs for materials science. The NGenuity Lab at NTU School of Materials Science &amp; Engineering, led by Asst Prof Leonard Ng Wei Tat.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="http://localhost:1313/instruments/">
+<meta property="og:image" content="http://localhost:1313/img/logo-1200.png">
+<link rel="canonical" href="http://localhost:1313/instruments/"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-source_hu_cffd198011f0f8d1.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-source_hu_d5522a3830bbc493.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-source_hu_d81087e2c568fceb.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/main.min.248f3cc759d749ff2f245cf30799851a121bd40ae0894f50ed194ea1b5378ab0.css" integrity="sha256-JI88x1nXSf8vJFzzB5mFGhIb1ArgiU9Q7RlOobU3irA=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
+</head>
+<body class="page page--section section--instruments"><header class="site-header" data-sticky>
+  <div class="container site-header__inner">
+    <a href="/" class="site-header__brand" aria-label="NGenuity Lab home">
+      <img src="/img/logo_hu_4094330c6f63b3b6.png" alt="NGenuity Lab" width="320" height="97" loading="eager" decoding="async">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/research/">Research</a></li>
+        <li><a href="/instruments/" aria-current="page">Instruments</a></li>
+        <li><a href="/people/">People</a></li>
+        <li><a href="/publications/">Publications</a></li>
+        <li><a href="/join/">Join us</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<script>
+  document.querySelector('.nav-toggle')?.addEventListener('click', (e) => {
+    const btn = e.currentTarget;
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    document.body.classList.toggle('nav-open', !open);
+  });
+</script>
+<main id="main">
+<section class="research-hero">
+  <div class="container">
+    <p class="section__eyebrow">Instruments</p>
+    <h1>We do not buy the robot. We build it, and then we publish it.</h1>
+    <p class="prose__subtitle">
+      A self-driving laboratory is only as open as its hardware. Commercial automation
+      prices small labs out of autonomous experimentation entirely, so the NGenuity Lab
+      designs its own instruments, puts the designs and firmware in the open, and reports
+      them as peer-reviewed work rather than as internal infrastructure.
+    </p>
+  </div>
+  <div class="container">
+    <figure class="banner">
+      <img src="/img/renders/heimdall-trio_hu_65e27a86ae1f795f.webp" alt="3D render of three HEIMDALL workstations side by side, each set up for a different task" width="2000" height="760" loading="eager" decoding="async">
+      <figcaption class="hero__caption">One frame, three workstations. 3D illustration.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="instruments">
+
+      <article class="instrument"><figure class="instrument__media">
+          <video data-loop muted loop playsinline preload="none"
+                 width="720" height="480" poster="/img/instruments/heimdall-loop-poster_hu_5163893cb9f7b9cd.webp"
+                 aria-label="HEIMDALL running: the gantry carries the pipette across the well plate and lowers it to dispense. Silent looping animation.">
+            <source src="/video/heimdall-loop.webm" type="video/webm" media="(prefers-reduced-motion: no-preference)">
+            <source src="/video/heimdall-loop.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)">
+            <img src="/img/instruments/heimdall-loop-poster_hu_5163893cb9f7b9cd.webp" alt="Assembled HEIMDALL automated liquid handler" width="720" height="480" loading="lazy" decoding="async">
+          </video>
+        </figure>
+        <h2 class="instrument__name">HEIMDALL</h2>
+        <p class="instrument__kind">Automated liquid handler · open hardware</p>
+        <p>
+          A low-cost automated pipetting platform that closes its own loop with sight.
+          A camera photographs the pipette's volume dial, a vision-language model reads
+          the current volume, and a stepper motor turns the dial until it matches the
+          target. Positioning runs on lead screws and G-code against a mapped well plate,
+          and the piston emulates human technique: reverse pipetting, tip-dipping,
+          controlled agitation.
+        </p>
+        <p>
+          The 3D-printable hardware, Marlin firmware, G-code workflows and Python control
+          software are openly available, so any lab can build one.
+        </p>
+        <p class="instrument__links">
+          <a href="https://heimdallsdl.netlify.app/" target="_blank" rel="noopener">Build your own at heimdallsdl.netlify.app</a><br>
+          <a href="/publications/">Method paper: <em>Digital Discovery</em>, in press</a>
+        </p>
+      </article>
+
+      <article class="instrument"><figure class="instrument__media">
+          <video data-loop muted loop playsinline preload="none"
+                 width="720" height="480" poster="/img/instruments/microfactory-loop-poster_hu_52dff96dcd0ed227.webp"
+                 aria-label="The MicroFactory line running: printed cells travel along the web from the slot-die heads, past the annealing heaters, to the test window under the solar simulator. Silent looping animation.">
+            <source src="/video/microfactory-loop.webm" type="video/webm" media="(prefers-reduced-motion: no-preference)">
+            <source src="/video/microfactory-loop.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)">
+            <img src="/img/instruments/microfactory-loop-poster_hu_52dff96dcd0ed227.webp" alt="The MicroFactory roll-to-roll line: unwinder, two slot-die heads with annealing heaters, solar simulator over the test window, and the device roll" width="720" height="480" loading="lazy" decoding="async">
+          </video>
+        </figure>
+        <h2 class="instrument__name">MicroFactory</h2>
+        <p class="instrument__kind">Roll-to-roll photovoltaic digital twin</p>
+        <p>
+          A manufacturing-faithful digital twin of a continuous printing line, capable of
+          autonomously optimising a roll-to-roll printing process across a 36-parameter
+          space. It was built so that the gap between a laboratory solar cell and a printed
+          module could be treated as an optimisation problem instead of a multi-year
+          engineering exercise.
+        </p>
+        <p>
+          The MicroFactory paradigm is now the reference design for a small number of
+          self-driving photovoltaic laboratories operating internationally.
+        </p>
+        <p class="muted"><em>The animation is a render of the published line geometry, not a
+          photograph of the machine.</em></p>
+        <p class="instrument__links">
+          <a href="https://doi.org/10.1016/j.xcrp.2024.102038" rel="noopener">Cell Reports Physical Science, 2024</a><br>
+          <a href="/research/#photovoltaics">The photovoltaics programme</a>
+        </p>
+      </article>
+
+      <article class="instrument"><figure class="instrument__media panel-labelled">
+          <video data-loop muted loop playsinline preload="none"
+                 width="720" height="480" poster="/img/instruments/panel-loop-poster_hu_559702b13edae74.webp"
+                 aria-label="A solar module at end of life, shown pulled apart into its layers: glass, encapsulant, cells with silver fingers and copper interconnect ribbons, backsheet and aluminium frame. Silent looping animation.">
+            <source src="/video/panel-loop.webm" type="video/webm" media="(prefers-reduced-motion: no-preference)">
+            <source src="/video/panel-loop.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)">
+            <img src="/img/instruments/panel-loop-poster_hu_559702b13edae74.webp" alt="A solar module at end of life, pulled apart into glass, encapsulant, cells with silver and copper contacts, backsheet and aluminium frame" width="720" height="480" loading="lazy" decoding="async">
+          </video>
+          
+          <div class="panel-labels" aria-hidden="true" data-anchors='
+[[26.3,26.5,73.5,37.5,30.3,45.2,72.5,56.1,28.2,63.5,71.6,72.9],[26.3,26.4,73.5,37.6,30.3,45.1,72.5,56.2,28.2,63.4,71.7,73.0],[26.3,26.4,73.5,37.7,30.4,45.1,72.6,56.3,28.3,63.3,71.7,73.1],[26.4,26.3,73.5,37.8,30.4,45.0,72.6,56.4,28.3,63.2,71.7,73.2],[26.4,26.2,73.6,37.9,30.4,44.9,72.6,56.5,28.3,63.1,71.7,73.3],[26.4,26.2,73.6,37.9,30.4,44.8,72.6,56.6,28.3,63.0,71.7,73.4],[26.5,26.1,73.6,38.0,30.5,44.8,72.6,56.7,28.4,62.9,71.7,73.5],[26.5,26.1,73.6,38.1,30.5,44.7,72.6,56.8,28.4,62.8,71.7,73.6],[26.6,26.0,73.6,38.2,30.5,44.6,72.6,56.8,28.4,62.7,71.7,73.7],[26.6,25.9,73.6,38.2,30.5,44.6,72.6,56.9,28.5,62.6,71.7,73.8],[26.6,25.9,73.6,38.3,30.6,44.5,72.6,57.0,28.5,62.5,71.7,73.9],[26.7,25.8,73.6,38.4,30.6,44.4,72.6,57.1,28.5,62.5,71.8,74.0],[26.7,25.8,73.6,38.4,30.6,44.4,72.7,57.2,28.5,62.4,71.8,74.1],[26.7,25.7,73.7,38.5,30.7,44.3,72.7,57.3,28.6,62.3,71.8,74.2],[26.8,25.7,73.7,38.6,30.7,44.3,72.7,57.3,28.6,62.2,71.8,74.3],[26.8,25.6,73.7,38.6,30.7,44.2,72.7,57.4,28.6,62.2,71.8,74.3],[26.8,25.6,73.7,38.7,30.7,44.2,72.7,57.5,28.7,62.1,71.8,74.4],[26.8,25.5,73.7,38.7,30.8,44.1,72.7,57.5,28.7,62.0,71.8,74.5],[26.9,25.5,73.7,38.8,30.8,44.1,72.7,57.6,28.7,62.0,71.8,74.6],[26.9,25.4,73.7,38.8,30.8,44.0,72.7,57.6,28.7,61.9,71.8,74.6],[26.9,25.4,73.7,38.9,30.8,44.0,72.7,57.7,28.8,61.9,71.8,74.7],[26.9,25.4,73.7,38.9,30.8,44.0,72.7,57.7,28.8,61.8,71.8,74.7],[27.0,25.3,73.7,39.0,30.8,43.9,72.7,57.8,28.8,61.8,71.8,74.8],[27.0,25.3,73.7,39.0,30.9,43.9,72.7,57.8,28.8,61.7,71.8,74.8],[27.0,25.3,73.7,39.0,30.9,43.9,72.7,57.8,28.8,61.7,71.8,74.9],[27.0,25.3,73.7,39.0,30.9,43.9,72.7,57.9,28.8,61.7,71.8,74.9],[27.0,25.3,73.7,39.1,30.9,43.9,72.7,57.9,28.8,61.7,71.8,74.9],[27.0,25.3,73.7,39.1,30.9,43.8,72.7,57.9,28.8,61.7,71.8,74.9],[27.0,25.2,73.7,39.1,30.9,43.8,72.7,57.9,28.9,61.6,71.8,74.9],[27.0,25.2,73.7,39.1,30.9,43.8,72.7,57.9,28.9,61.6,71.8,75.0],[27.0,25.2,73.7,39.1,30.9,43.8,72.7,57.9,28.9,61.6,71.8,75.0],[27.0,25.2,73.7,39.1,30.9,43.8,72.7,57.9,28.9,61.6,71.8,75.0],[27.0,25.2,73.7,39.1,30.9,43.8,72.7,57.9,28.9,61.6,71.8,74.9],[27.0,25.3,73.7,39.1,30.9,43.8,72.7,57.9,28.8,61.7,71.8,74.9],[27.0,25.3,73.7,39.1,30.9,43.9,72.7,57.9,28.8,61.7,71.8,74.9],[27.0,25.3,73.7,39.0,30.9,43.9,72.7,57.9,28.8,61.7,71.8,74.9],[27.0,25.3,73.7,39.0,30.9,43.9,72.7,57.8,28.8,61.7,71.8,74.9],[27.0,25.3,73.7,39.0,30.9,43.9,72.7,57.8,28.8,61.7,71.8,74.8],[27.0,25.3,73.7,39.0,30.8,43.9,72.7,57.8,28.8,61.8,71.8,74.8],[26.9,25.4,73.7,38.9,30.8,44.0,72.7,57.7,28.8,61.8,71.8,74.7],[26.9,25.4,73.7,38.9,30.8,44.0,72.7,57.7,28.8,61.9,71.8,74.7],[26.9,25.4,73.7,38.8,30.8,44.0,72.7,57.6,28.7,61.9,71.8,74.6],[26.9,25.5,73.7,38.8,30.8,44.1,72.7,57.6,28.7,62.0,71.8,74.6],[26.8,25.5,73.7,38.7,30.8,44.1,72.7,57.5,28.7,62.0,71.8,74.5],[26.8,25.6,73.7,38.7,30.7,44.2,72.7,57.5,28.7,62.1,71.8,74.4],[26.8,25.6,73.7,38.6,30.7,44.2,72.7,57.4,28.6,62.2,71.8,74.3],[26.8,25.7,73.7,38.6,30.7,44.3,72.7,57.3,28.6,62.2,71.8,74.3],[26.7,25.7,73.7,38.5,30.7,44.3,72.7,57.3,28.6,62.3,71.8,74.2],[26.7,25.8,73.6,38.4,30.6,44.4,72.7,57.2,28.5,62.4,71.8,74.1],[26.7,25.8,73.6,38.4,30.6,44.4,72.6,57.1,28.5,62.5,71.8,74.0],[26.6,25.9,73.6,38.3,30.6,44.5,72.6,57.0,28.5,62.5,71.7,73.9],[26.6,25.9,73.6,38.2,30.5,44.6,72.6,56.9,28.5,62.6,71.7,73.8],[26.6,26.0,73.6,38.2,30.5,44.6,72.6,56.8,28.4,62.7,71.7,73.7],[26.5,26.1,73.6,38.1,30.5,44.7,72.6,56.8,28.4,62.8,71.7,73.6],[26.5,26.1,73.6,38.0,30.5,44.8,72.6,56.7,28.4,62.9,71.7,73.5],[26.4,26.2,73.6,37.9,30.4,44.8,72.6,56.6,28.3,63.0,71.7,73.4],[26.4,26.2,73.6,37.9,30.4,44.9,72.6,56.5,28.3,63.1,71.7,73.3],[26.4,26.3,73.5,37.8,30.4,45.0,72.6,56.4,28.3,63.2,71.7,73.2],[26.3,26.4,73.5,37.7,30.4,45.1,72.6,56.3,28.3,63.3,71.7,73.1],[26.3,26.4,73.5,37.6,30.3,45.1,72.5,56.2,28.2,63.4,71.7,73.0],[26.3,26.5,73.5,37.5,30.3,45.2,72.5,56.1,28.2,63.5,71.6,72.9],[26.3,26.6,73.5,37.5,30.3,45.3,72.5,56.0,28.2,63.6,71.6,72.8],[26.2,26.7,73.5,37.4,30.3,45.3,72.5,55.9,28.1,63.7,71.6,72.7],[26.2,26.7,73.4,37.3,30.2,45.4,72.5,55.8,28.1,63.8,71.6,72.6],[26.2,26.8,73.4,37.2,30.2,45.5,72.4,55.7,28.1,63.9,71.6,72.5],[26.1,26.9,73.4,37.2,30.2,45.6,72.4,55.6,28.1,64.0,71.6,72.4],[26.1,26.9,73.4,37.1,30.2,45.6,72.4,55.5,28.1,64.1,71.5,72.2],[26.1,27.0,73.3,37.0,30.2,45.7,72.4,55.5,28.0,64.2,71.5,72.1],[26.1,27.1,73.3,36.9,30.1,45.8,72.4,55.4,28.0,64.3,71.5,72.1],[26.0,27.1,73.3,36.9,30.1,45.8,72.3,55.3,28.0,64.3,71.5,72.0],[26.0,27.2,73.3,36.8,30.1,45.9,72.3,55.2,28.0,64.4,71.5,71.9],[26.0,27.2,73.2,36.7,30.1,46.0,72.3,55.1,28.0,64.5,71.4,71.8],[26.0,27.3,73.2,36.7,30.1,46.0,72.3,55.0,28.0,64.6,71.4,71.7],[26.0,27.4,73.2,36.6,30.1,46.1,72.3,55.0,27.9,64.7,71.4,71.6],[26.0,27.4,73.2,36.5,30.1,46.2,72.2,54.9,27.9,64.8,71.4,71.5],[25.9,27.5,73.2,36.5,30.1,46.2,72.2,54.8,27.9,64.8,71.4,71.4],[25.9,27.5,73.1,36.4,30.0,46.3,72.2,54.8,27.9,64.9,71.3,71.4],[25.9,27.6,73.1,36.4,30.0,46.3,72.2,54.7,27.9,65.0,71.3,71.3],[25.9,27.6,73.1,36.3,30.0,46.4,72.2,54.7,27.9,65.0,71.3,71.2],[25.9,27.6,73.1,36.3,30.0,46.4,72.1,54.6,27.9,65.1,71.3,71.2],[25.9,27.7,73.1,36.3,30.0,46.4,72.1,54.6,27.9,65.1,71.3,71.1],[25.9,27.7,73.0,36.2,30.0,46.5,72.1,54.5,27.9,65.2,71.3,71.1],[25.9,27.7,73.0,36.2,30.0,46.5,72.1,54.5,27.9,65.2,71.2,71.0],[25.9,27.8,73.0,36.2,30.0,46.5,72.1,54.4,27.9,65.3,71.2,71.0],[25.9,27.8,73.0,36.1,30.0,46.6,72.1,54.4,27.9,65.3,71.2,71.0],[25.9,27.8,73.0,36.1,30.0,46.6,72.1,54.4,27.9,65.3,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.0,54.4,27.8,65.4,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.0,54.3,27.8,65.4,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.0,54.3,27.8,65.4,71.2,70.9],[25.9,27.9,73.0,36.1,30.0,46.6,72.0,54.3,27.8,65.4,71.2,70.9],[25.9,27.9,73.0,36.1,30.0,46.6,72.0,54.3,27.8,65.4,71.2,70.9],[25.9,27.9,73.0,36.1,30.0,46.6,72.0,54.3,27.8,65.4,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.0,54.3,27.8,65.4,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.0,54.3,27.8,65.4,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.0,54.4,27.8,65.4,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.1,54.4,27.9,65.3,71.2,70.9],[25.9,27.8,73.0,36.1,30.0,46.6,72.1,54.4,27.9,65.3,71.2,71.0],[25.9,27.8,73.0,36.2,30.0,46.5,72.1,54.4,27.9,65.3,71.2,71.0],[25.9,27.7,73.0,36.2,30.0,46.5,72.1,54.5,27.9,65.2,71.2,71.0],[25.9,27.7,73.0,36.2,30.0,46.5,72.1,54.5,27.9,65.2,71.3,71.1],[25.9,27.7,73.1,36.3,30.0,46.4,72.1,54.6,27.9,65.1,71.3,71.1],[25.9,27.6,73.1,36.3,30.0,46.4,72.1,54.6,27.9,65.1,71.3,71.2],[25.9,27.6,73.1,36.3,30.0,46.4,72.2,54.7,27.9,65.0,71.3,71.2],[25.9,27.6,73.1,36.4,30.0,46.3,72.2,54.7,27.9,65.0,71.3,71.3],[25.9,27.5,73.1,36.4,30.0,46.3,72.2,54.8,27.9,64.9,71.3,71.4],[25.9,27.5,73.2,36.5,30.1,46.2,72.2,54.8,27.9,64.8,71.4,71.4],[26.0,27.4,73.2,36.5,30.1,46.2,72.2,54.9,27.9,64.8,71.4,71.5],[26.0,27.4,73.2,36.6,30.1,46.1,72.3,55.0,27.9,64.7,71.4,71.6],[26.0,27.3,73.2,36.7,30.1,46.0,72.3,55.0,28.0,64.6,71.4,71.7],[26.0,27.2,73.2,36.7,30.1,46.0,72.3,55.1,28.0,64.5,71.4,71.8],[26.0,27.2,73.3,36.8,30.1,45.9,72.3,55.2,28.0,64.4,71.5,71.9],[26.0,27.1,73.3,36.9,30.1,45.8,72.3,55.3,28.0,64.3,71.5,72.0],[26.1,27.1,73.3,36.9,30.1,45.8,72.4,55.4,28.0,64.3,71.5,72.1],[26.1,27.0,73.3,37.0,30.2,45.7,72.4,55.5,28.0,64.2,71.5,72.1],[26.1,26.9,73.4,37.1,30.2,45.6,72.4,55.5,28.1,64.1,71.5,72.2],[26.1,26.9,73.4,37.2,30.2,45.6,72.4,55.6,28.1,64.0,71.6,72.4],[26.2,26.8,73.4,37.2,30.2,45.5,72.4,55.7,28.1,63.9,71.6,72.5],[26.2,26.7,73.4,37.3,30.2,45.4,72.5,55.8,28.1,63.8,71.6,72.6],[26.2,26.7,73.5,37.4,30.3,45.3,72.5,55.9,28.1,63.7,71.6,72.7],[26.3,26.6,73.5,37.5,30.3,45.3,72.5,56.0,28.2,63.6,71.6,72.8]]'>
+            <span class="panel-label panel-label--l" style="left:26.3%;top:26.5%"><i></i><b>Glass</b></span>
+            <span class="panel-label panel-label--r" style="left:73.5%;top:37.5%"><i></i><b>Encapsulant</b></span>
+            <span class="panel-label panel-label--l" style="left:30.3%;top:45.2%"><i></i><b>Solar cells<small>silver · copper</small></b></span>
+            <span class="panel-label panel-label--r" style="left:72.5%;top:56.1%"><i></i><b>Encapsulant</b></span>
+            <span class="panel-label panel-label--l" style="left:28.2%;top:63.5%"><i></i><b>Backsheet</b></span>
+            <span class="panel-label panel-label--r" style="left:71.6%;top:72.9%"><i></i><b>Aluminium frame</b></span>
+          </div>
+        </figure>
+        <h2 class="instrument__name">HYDRA platform</h2>
+        <p class="instrument__kind">Autonomous hydrometallurgy rig</p>
+        <p>
+          The experimental platform behind our critical-metal recovery programme, where
+          Pourbaix diagrams, mass balance and Gibbs-Duhem relations sit inside the model
+          proposing the next experiment, so the rig is never asked to run a chemistry that
+          cannot happen.
+        </p>
+        <p class="muted"><em>Above is the feedstock, not the rig: a solar module at end of
+          life, pulled apart to show where the silver, copper and aluminium sit. The HYDRA
+          platform that recovers them is being built.</em></p>
+        <p class="muted"><em>Hardware description and photographs to be added. [to confirm]</em></p>
+        <p class="instrument__links">
+          <a href="/research/#hydra">The HYDRA programme</a>
+        </p>
+      </article>
+
+    </div>
+
+    <div class="join-us">
+      <div>
+        <h2>Building one of these in your own lab?</h2>
+        <p>The designs are open. If you are stuck on a build, or you want to run something we have not tried, write to us.</p>
+      </div>
+      <a class="btn btn--primary" href="/join/">Work with us</a>
+    </div>
+  </div>
+</section>
+</main><footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <p class="site-footer__name">NGenuity Lab</p>
+      <p class="site-footer__tagline">Self-driving labs for materials science</p>
+      <a class="site-footer__ntu" href="https://www.ntu.edu.sg/" rel="noopener" aria-label="Nanyang Technological University">
+        <img src="/img/ntu-logo_hu_6838aa42806eb6ad.png" alt="Nanyang Technological University" width="300" height="108" loading="lazy" decoding="async">
+      </a>
+    </div>
+    <div>
+      <h2 class="site-footer__heading">Get in touch</h2>
+      <ul class="site-footer__list">
+        <li><a href="/join/"><strong>Join us: open positions</strong></a></li><li><a href="https://scholar.google.com/citations?user=3BFrXjMAAAAJ" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://heimdallsdl.netlify.app/" target="_blank" rel="noopener">HEIMDALL open hardware</a></li><li><a href="mailto:leonard.ngwt@ntu.edu.sg">leonard.ngwt@ntu.edu.sg</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-footer__meta">
+    <p>&copy; 2026 NGenuity Lab · NTU School of Materials Science &amp; Engineering</p>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox__close" type="button" aria-label="Close image viewer">×</button>
+  <figure class="lightbox__figure">
+    <img class="lightbox__img" src="" alt="">
+    <figcaption class="lightbox__caption"></figcaption>
+  </figure>
+</div>
+<script>
+(() => {
+  const lb = document.getElementById('lightbox');
+  if (!lb) return;
+  const img = lb.querySelector('.lightbox__img');
+  const cap = lb.querySelector('.lightbox__caption');
+  const closeBtn = lb.querySelector('.lightbox__close');
+  let lastFocus = null;
+
+  const open = (src, alt) => {
+    img.src = src;
+    img.alt = alt || '';
+    cap.textContent = alt || '';
+    lb.hidden = false;
+    requestAnimationFrame(() => lb.classList.add('is-open'));
+    document.body.style.overflow = 'hidden';
+    lastFocus = document.activeElement;
+    closeBtn.focus();
+  };
+  const close = () => {
+    lb.classList.remove('is-open');
+    setTimeout(() => {
+      lb.hidden = true;
+      img.src = '';
+      document.body.style.overflow = '';
+      if (lastFocus) lastFocus.focus();
+    }, 200);
+  };
+
+  document.addEventListener('click', (e) => {
+    const trigger = e.target.closest('.lightbox-trigger');
+    if (trigger) {
+      e.preventDefault();
+      open(trigger.dataset.src, trigger.dataset.alt);
+      return;
+    }
+    if (e.target === lb || e.target === closeBtn || e.target.closest('.lightbox__close')) {
+      close();
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !lb.hidden) close();
+  });
+})();
+</script>
+<script>
+
+
+(() => {
+  const vids = document.querySelectorAll('video[data-loop]');
+  if (!vids.length) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.play().catch(() => {}); }
+      else { e.target.pause(); }
+    });
+  }, { rootMargin: '200px 0px' });
+  vids.forEach((v) => io.observe(v));
+})();
+</script>
+<script>
+
+
+(() => {
+  const box = document.querySelector('.panel-labels');
+  if (!box) return;
+  const video = box.parentElement.querySelector('video');
+  let A; try { A = JSON.parse(box.dataset.anchors); } catch (e) { return; }
+  const labels = [...box.querySelectorAll('.panel-label')];
+  const FPS = 20, FIRST = 0.3, STEP = 0.45, CLEAR = 5.6;
+  let raf = 0;
+  const tick = () => {
+    const t = video.currentTime;
+    const row = A[Math.floor(t * FPS) % A.length];
+    labels.forEach((el, i) => {
+      el.style.left = row[2 * i] + '%';
+      el.style.top = row[2 * i + 1] + '%';
+      el.classList.toggle('is-out', t >= FIRST + STEP * i && t < CLEAR);
+    });
+    raf = requestAnimationFrame(tick);
+  };
+  video.addEventListener('playing', () => { box.classList.add('is-live'); cancelAnimationFrame(raf); tick(); });
+  video.addEventListener('pause', () => cancelAnimationFrame(raf));
+})();
+</script>
+<script>
+
+
+(() => {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  document.querySelectorAll('[data-reel]').forEach((reel) => {
+    const shots = [...reel.querySelectorAll('.reel__shot')];
+    const cap = reel.querySelector('figcaption');
+    if (shots.length < 2) return;
+    let i = 0, timer = 0;
+    const step = () => {
+      shots[i].classList.remove('is-on');
+      i = (i + 1) % shots.length;
+      shots[i].classList.add('is-on');
+      if (cap) cap.textContent = shots[i].dataset.caption;
+    };
+    new IntersectionObserver(([e]) => {
+      clearInterval(timer);
+      reel.classList.toggle('is-playing', e.isIntersecting);
+      if (e.isIntersecting) timer = setInterval(step, 4500);
+    }, { threshold: 0.35 }).observe(reel);
+  });
+  const targets = document.querySelectorAll('main .reel, main .research-figure, main .instrument, main .paradigm, main .concept, main .banner, main .team-photo, main .research-pillar__meta, main .person, main .card');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  targets.forEach((t, n) => { t.classList.add('rise'); t.style.transitionDelay = (n % 5) * 70 + 'ms'; io.observe(t); });
+})();
+</script>
+<script>
+ 
+(() => {
+  const v = document.querySelector('[data-venn]');
+  if (!v || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  v.classList.add('is-waiting');
+  new IntersectionObserver(([e], io) => {
+    if (e.isIntersecting) { v.classList.replace('is-waiting', 'is-playing'); io.disconnect(); }
+  }, { threshold: 0.4 }).observe(v);
+})();
+</script>
+</body>
+</html>

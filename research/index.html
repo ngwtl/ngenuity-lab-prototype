@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Research · NGenuity Lab</title>
+<meta name="description" content="Self-driving labs for materials science. The NGenuity Lab at NTU School of Materials Science &amp; Engineering, led by Asst Prof Leonard Ng Wei Tat.">
+<meta property="og:title" content="Research · NGenuity Lab">
+<meta property="og:description" content="Self-driving labs for materials science. The NGenuity Lab at NTU School of Materials Science &amp; Engineering, led by Asst Prof Leonard Ng Wei Tat.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="http://localhost:1313/research/">
+<meta property="og:image" content="http://localhost:1313/img/logo-1200.png">
+<link rel="canonical" href="http://localhost:1313/research/"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-source_hu_cffd198011f0f8d1.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-source_hu_d5522a3830bbc493.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-source_hu_d81087e2c568fceb.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/main.min.248f3cc759d749ff2f245cf30799851a121bd40ae0894f50ed194ea1b5378ab0.css" integrity="sha256-JI88x1nXSf8vJFzzB5mFGhIb1ArgiU9Q7RlOobU3irA=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
+</head>
+<body class="page page--section section--research"><header class="site-header" data-sticky>
+  <div class="container site-header__inner">
+    <a href="/" class="site-header__brand" aria-label="NGenuity Lab home">
+      <img src="/img/logo_hu_4094330c6f63b3b6.png" alt="NGenuity Lab" width="320" height="97" loading="eager" decoding="async">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/research/" aria-current="page">Research</a></li>
+        <li><a href="/instruments/">Instruments</a></li>
+        <li><a href="/people/">People</a></li>
+        <li><a href="/publications/">Publications</a></li>
+        <li><a href="/join/">Join us</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<script>
+  document.querySelector('.nav-toggle')?.addEventListener('click', (e) => {
+    const btn = e.currentTarget;
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    document.body.classList.toggle('nav-open', !open);
+  });
+</script>
+<main id="main">
+<section class="research-hero">
+  <div class="container">
+    <p class="section__eyebrow">Research</p>
+    <h1>Four application domains, one closed-loop architecture.</h1>
+    <p class="prose__subtitle">
+      The NGenuity Lab builds autonomous materials-discovery infrastructure: self-driving laboratories
+      that couple robotics, physics-constrained machine learning, and high-throughput experimentation
+      in closed-loop systems that compress the materials development cycle from years to days.
+    </p>
+<figure class="paradigms" aria-label="The five paradigms of materials science research, from empirical science to self-driving laboratories">
+  <ol class="paradigms__row">
+    <li class="paradigm" style="--c: var(--accent-teal)">
+      <svg class="paradigm__mark" viewBox="0 0 120 90" aria-hidden="true">
+        <path class="pm-fill" d="M41.5 60h37l7.6 14.2A4.5 4.5 0 0 1 82 81H38a4.5 4.5 0 0 1-4.1-6.8z"/>
+        <path class="pm-line" d="M49 11h22M54 11v25L33.9 74.2A4.5 4.5 0 0 0 38 81h44a4.5 4.5 0 0 0 4.1-6.8L66 36V11"/>
+        <circle class="pm-dot pm-bubble" cx="52" cy="70" r="2.6"/>
+        <circle class="pm-dot pm-bubble pm-d2" cx="61" cy="73" r="2"/>
+        <circle class="pm-dot pm-bubble pm-d3" cx="69" cy="69" r="2.4"/>
+      </svg>
+      <p class="paradigm__era">Before 1600</p>
+      <h3 class="paradigm__name"><span>1st</span> Empirical science</h3>
+      <p class="paradigm__what">Observe, try, record.</p>
+    </li>
+    <li class="paradigm" style="--c: var(--accent-green)">
+      <svg class="paradigm__mark" viewBox="0 0 120 90" aria-hidden="true">
+        <path class="pm-line pm-faint" d="M22 12v66h84"/>
+        <path class="pm-line pm-draw" pathLength="1" d="M27 72C52 70 62 34 102 20"/>
+        <text class="pm-text" x="34" y="26">U = Q + W</text>
+      </svg>
+      <p class="paradigm__era">From 1600</p>
+      <h3 class="paradigm__name"><span>2nd</span> Theoretical science</h3>
+      <p class="paradigm__what">Laws and models explain what is observed.</p>
+    </li>
+    <li class="paradigm" style="--c: var(--accent-orange)">
+      <svg class="paradigm__mark" viewBox="0 0 120 90" aria-hidden="true">
+        <path class="pm-line pm-faint" d="M36 21h48M36 45h48M36 69h48M36 21v48M60 21v48M84 21v48"/>
+        <circle class="pm-dot pm-jig" cx="36" cy="21" r="5"/><circle class="pm-dot pm-jig pm-d2" cx="60" cy="21" r="5"/><circle class="pm-dot pm-jig pm-d3" cx="84" cy="21" r="5"/>
+        <circle class="pm-dot pm-jig pm-d3" cx="36" cy="45" r="5"/><circle class="pm-dot pm-jig" cx="60" cy="45" r="5"/><circle class="pm-dot pm-jig pm-d2" cx="84" cy="45" r="5"/>
+        <circle class="pm-dot pm-jig pm-d2" cx="36" cy="69" r="5"/><circle class="pm-dot pm-jig pm-d3" cx="60" cy="69" r="5"/><circle class="pm-dot pm-jig" cx="84" cy="69" r="5"/>
+      </svg>
+      <p class="paradigm__era">From 1950</p>
+      <h3 class="paradigm__name"><span>3rd</span> Computational science</h3>
+      <p class="paradigm__what">Simulation: molecular dynamics, density functional theory.</p>
+    </li>
+    <li class="paradigm" style="--c: #d99a00">
+      <svg class="paradigm__mark" viewBox="0 0 120 90" aria-hidden="true">
+        <path class="pm-line pm-faint" d="M22 12v66h84"/>
+        <circle class="pm-dot pm-pop" style="--i:0" cx="32" cy="66" r="3"/><circle class="pm-dot pm-pop" style="--i:1" cx="42" cy="56" r="3"/>
+        <circle class="pm-dot pm-pop" style="--i:2" cx="50" cy="62" r="3"/><circle class="pm-dot pm-pop" style="--i:3" cx="59" cy="46" r="3"/>
+        <circle class="pm-dot pm-pop" style="--i:4" cx="68" cy="50" r="3"/><circle class="pm-dot pm-pop" style="--i:5" cx="77" cy="35" r="3"/>
+        <circle class="pm-dot pm-pop" style="--i:6" cx="87" cy="38" r="3"/><circle class="pm-dot pm-pop" style="--i:7" cx="97" cy="24" r="3"/>
+        <path class="pm-line pm-fit" pathLength="1" d="M27 70L102 22"/>
+      </svg>
+      <p class="paradigm__era">From 2000</p>
+      <h3 class="paradigm__name"><span>4th</span> Data-driven science</h3>
+      <p class="paradigm__what">Prediction and structure-property relationships, mined from data.</p>
+    </li>
+    <li class="paradigm paradigm--now" style="--c: #ffffff">
+      <svg class="paradigm__mark" viewBox="0 0 120 90" aria-hidden="true">
+        <circle class="pm-line pm-ring" cx="60" cy="45" r="30"/>
+        <circle class="pm-dot" cx="60" cy="15" r="5"/><circle class="pm-dot" cx="90" cy="45" r="5"/>
+        <circle class="pm-dot" cx="60" cy="75" r="5"/><circle class="pm-dot" cx="30" cy="45" r="5"/>
+        <g class="pm-orbit"><circle class="pm-runner" cx="60" cy="15" r="8"/></g>
+      </svg>
+      <p class="paradigm__era">Now</p>
+      <h3 class="paradigm__name"><span>5th</span> Self-driving laboratories</h3>
+      <p class="paradigm__what">Predict, make, measure, learn: AI and robots closing the loop on their own.</p>
+    </li>
+  </ol>
+  <figcaption>The five paradigms of materials science research. The lab works in the fifth.</figcaption>
+</figure>
+<div class="concepts">
+      <figure class="concept">
+        <video data-loop muted loop playsinline preload="none" poster="/img/renders/concept-sdl-poster.jpg" width="600" height="346" aria-label="A robot arm dispenses into a well plate beside an analyser. Silent looping animation.">
+          <source src="/video/concept-sdl.mp4" type="video/mp4">
+        </video>
+        <figcaption>Robots that make and measure</figcaption>
+      </figure>
+      <figure class="concept">
+        <video data-loop muted loop playsinline preload="none" poster="/img/renders/concept-llm-poster.jpg" width="600" height="346" aria-label="Blocks of text pass through layers and come out as a crystal structure. Silent looping animation.">
+          <source src="/video/concept-llm.mp4" type="video/mp4">
+        </video>
+        <figcaption>Language models that read and plan</figcaption>
+      </figure>
+      <figure class="concept">
+        <video data-loop muted loop playsinline preload="none" poster="/img/renders/concept-gnn-poster.jpg" width="600" height="346" aria-label="A lattice of atoms with signals passing along its bonds. Silent looping animation.">
+          <source src="/video/concept-gnn.mp4" type="video/mp4">
+        </video>
+        <figcaption>Graph networks that learn structure</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="photovoltaics">
+  <div class="container research-pillar">
+    <div class="research-pillar__meta">
+      <p class="pillar-num theme--01">01 · Energy</p>
+      <h2>Autonomous photovoltaic manufacturing</h2>
+    </div>
+    <div class="research-pillar__body">
+<figure class="reel" data-reel>
+  <div class="reel__stage">
+    <img class="reel__shot is-on" src="/img/renders/energy-stack_hu_89c3750921d341a2.webp" alt="3D render of a perovskite solar cell pulled apart, each layer labelled: gold contact, hole transport layer, perovskite absorber, buried interlayer, electron transport layer, transparent electrode and quartz substrate" data-caption="A perovskite solar cell, layer by layer. 3D illustration." width="1440" height="900" loading="eager" decoding="async">
+    <img class="reel__shot" src="/img/renders/sdl-loop_hu_45d32b8e7da4e941.webp" alt="3D render of four glowing stations joined in a ring" data-caption="Predict, make, measure, learn. 3D illustration." width="1440" height="900" loading="lazy" decoding="async">
+  </div>
+  <figcaption>A perovskite solar cell, layer by layer. 3D illustration.</figcaption>
+</figure>
+
+      <figure class="research-figure">
+        <img src="/img/figures/sdl-closed-loop.jpg" alt="Closed-loop self-driving lab: hardware, software, and domain-expertise loops converging on democratization and integration" loading="lazy" decoding="async">
+        <figcaption>The closed-loop architecture: hardware (high-throughput, robotics), software (optimisation, agentic workflows), and domain expertise (physics-informed modelling) coupled through democratisation and integration.</figcaption>
+      </figure>
+      <p>
+        Before this work, the gap between laboratory solar cells and scalable roll-to-roll manufacturing
+        was treated as an intrinsic multi-year device-engineering exercise, the so-called <em>scaling lag</em>
+        that has historically defined the organic and perovskite photovoltaic communities.
+      </p>
+      <p>
+        Our contribution, developed first in collaboration with CSIRO Manufacturing and extended through the
+        NGenuity Lab at NTU, has been to demonstrate that this gap is in fact a high-dimensional optimisation
+        problem amenable to closed-loop machine learning, and that the same architecture can be embedded
+        directly into manufacturing-scale digital twins. The flagship evidence is the
+        <strong>MicroFactory platform</strong> (<em>Cell Reports Physical Science</em> 2024), which established a
+        manufacturing-faithful digital twin capable of autonomously optimising a continuous printing process
+        across a 36-parameter space. Its translational reach was demonstrated by the world-first
+        <em>Nature Communications</em> 2024 paper on entirely roll-to-roll fabricated perovskite solar cell modules
+        produced under ambient room conditions.
+      </p>
+      <p>
+        The MicroFactory paradigm is now the reference design for a small number of self-driving photovoltaic
+        laboratories operating internationally, including ours. The programme is supported by the
+        <strong>LuminAI</strong> initiative and complementary work on carbon electrodes and non-fullerene acceptors.
+      </p>
+      <ul class="pillar-papers">
+        <li><strong>Cell Rep. Phys. Sci.</strong> 2024: A printing-inspired digital twin for closed-loop optimisation of R2R printed PVs</li>
+        <li><strong>Nat. Commun.</strong> 2024: First entirely R2R-fabricated perovskite modules under ambient conditions</li>
+        <li><strong>Adv. Funct. Mater.</strong> 2025: Biomass-derived furan polymers for hybrid perovskite stability</li>
+        <li><strong>Cell Rep. Phys. Sci.</strong> 2025: Strategies to achieve >19% efficiency for organic solar cells</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="cultivated-meat">
+  <div class="container research-pillar">
+    <div class="research-pillar__meta">
+      <p class="pillar-num theme--02">02 · Food</p>
+      <h2>Cultivated meat &amp; alternative-protein scaffolding</h2>
+    </div>
+    <div class="research-pillar__body">
+<figure class="reel" data-reel>
+  <div class="reel__stage">
+    <img class="reel__shot is-on" src="/img/renders/food-scaffold_hu_57417ac11066905c.webp" alt="3D render of a printed scaffold, the scaffold seeded with cells, and a block of cultivated meat" data-caption="From printed scaffold, to cells growing on it, to cultivated meat. 3D illustration." width="1440" height="900" loading="eager" decoding="async">
+    <img class="reel__shot" src="/img/renders/food-spindle_hu_ffb6a38b277fdcf4.webp" alt="3D render of a desktop machine winding a green fibre onto a rotating spindle" data-caption="Hydrogel fibre wound on a rotating spindle. 3D illustration." width="1440" height="900" loading="lazy" decoding="async">
+  </div>
+  <figcaption>From printed scaffold, to cells growing on it, to cultivated meat. 3D illustration.</figcaption>
+</figure>
+
+      <figure class="research-figure">
+        <img src="/img/figures/p4s-banner.jpg" alt="Researchers examining seedlings at Proteins4Singapore, TUMCREATE" loading="lazy" decoding="async">
+        <figcaption>Proteins4Singapore at TUMCREATE: protein extraction from microalgae and soybeans, one of two cultivated-meat programmes the lab is part of. Image courtesy TUMCREATE.</figcaption>
+      </figure>
+      <p>
+        Singapore's <strong>30 by 35</strong> food-security goal, 30% of nutritional needs produced locally by 2035,
+        is constrained in practice by the unit economics of cultivated meat scaffolding. Scaffolds
+        must simultaneously satisfy organoleptic, nutritional, and manufacturing criteria, and conventional
+        screening cannot keep pace with Singapore's timeline.
+      </p>
+      <p>
+        We are applying the digital-twin and closed-loop active-learning methodology proven in photovoltaics
+        to scaffold discovery, extending the autonomous materials-acceleration infrastructure into a
+        biologically complex domain. The lab's work on <strong>Proteins4Singapore</strong> at
+        TUMCREATE extends the architecture upstream into protein extraction from microalgae
+        and soybeans.
+      </p>
+      <p>
+        The deeper change here is conceptual: food materials are now a legitimate application domain for
+        autonomous experimentation, and the methodological innovations required, particularly how ML models
+        handle biological variability and multi-objective targets, feed back into the broader SDL platform.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="hydra">
+  <div class="container research-pillar">
+    <div class="research-pillar__meta">
+      <p class="pillar-num theme--03">03 · Circular Economy</p>
+      <h2>HYDRA: physics-constrained autonomous hydrometallurgy</h2>
+    </div>
+    <div class="research-pillar__body">
+<figure class="reel" data-reel>
+  <div class="reel__stage">
+    <img class="reel__shot is-on" src="/img/renders/hydra-landscape_hu_85647f23163294cd.webp" alt="3D render of a network of nodes hovering over an undulating surface" data-caption="A model exploring a process landscape. 3D illustration." width="1440" height="900" loading="eager" decoding="async">
+    <img class="reel__shot" src="/img/renders/hydra-panel_hu_ea7e4c5c27b528e.webp" alt="3D render of a solar module pulled apart and labelled: glass, encapsulant, copper ribbons, silicon cells with silver fingers, backsheet and aluminium frame" data-caption="The feedstock: a solar module at end of life. Gold marks the layers metal is recovered from. 3D illustration." width="1440" height="900" loading="lazy" decoding="async">
+  </div>
+  <figcaption>A model exploring a process landscape. 3D illustration.</figcaption>
+</figure>
+<p>
+        Only 13.8 of the 62 billion kilograms of e-waste generated globally in 2022 was formally recycled.
+        The photovoltaic and lithium-ion battery sectors alone will generate 80 million tonnes of waste by 2050,
+        representing a <strong>USD 15 billion</strong> recovery opportunity that is currently squandered because
+        hydrometallurgical process optimisation is slow, manual, and physics-blind. Traditional approaches
+        explore less than 0.1% of the parameter space, and current ML methods routinely propose
+        thermodynamically impossible conditions.
+      </p>
+      <p>
+        <strong>HYDRA</strong> (Hydrometallurgical Yield Discovery through Responsive Automation) embeds
+        Pourbaix diagrams, mass balance constraints, and Gibbs-Duhem relationships directly into the
+        neural-network architecture, so that every experiment proposed by the system is chemically feasible
+        <em>by construction</em> rather than by penalty. Paired with scale-invariant dimensionless learning
+        via the Buckingham π theorem, graph neural networks for multi-step extraction sequence planning,
+        and mechanism-aware Bayesian optimisation, the system is designed to compress the optimisation of
+        a five-metal recovery process for silver, copper, aluminium, tin and lead from <strong>six months to
+        seventy-two hours</strong> while preserving 98% of lab-scale yields at pilot scale.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="space">
+  <div class="container research-pillar">
+    <div class="research-pillar__meta">
+      <p class="pillar-num theme--04">04 · Space</p>
+      <h2>Photovoltaics in orbit</h2>
+    </div>
+    <div class="research-pillar__body">
+<figure class="reel" data-reel>
+  <div class="reel__stage">
+    <img class="reel__shot is-on" src="/img/renders/space-crimson1_hu_f5c6e6ff4b392911.webp" alt="3D render of a nanosatellite with deployed solar panels above the Earth" data-caption="A nanosatellite in low Earth orbit. 3D illustration." width="1440" height="900" loading="eager" decoding="async">
+    <img class="reel__shot" src="/img/renders/space-sunrise_hu_e9d9bced1372099c.webp" alt="3D render of a satellite above the night side of the Earth at sunrise" data-caption="An orbit crosses from shadow into sunlight about every ninety minutes. 3D illustration." width="1440" height="900" loading="lazy" decoding="async">
+    <img class="reel__shot" src="/img/renders/space-payload_hu_1a4bfadd0d770074.webp" alt="3D render of a circuit board carrying six small solar cells" data-caption="A payload board carrying six cells. 3D illustration." width="1440" height="900" loading="lazy" decoding="async">
+    <img class="reel__shot" src="/img/renders/space-orbit_hu_629575acd6dd696b.webp" alt="3D render of the Earth with a dotted orbit drawn around it" data-caption="The orbit. 3D illustration." width="1440" height="900" loading="lazy" decoding="async">
+  </div>
+  <figcaption>A nanosatellite in low Earth orbit. 3D illustration.</figcaption>
+</figure>
+<p>
+        Perovskite solar cells fabricated in this lab are currently in orbit aboard
+        <strong>CRIMSON-1</strong>, NTU's nanosatellite. A printed photovoltaic is designed
+        for an environment that cannot be reproduced on a bench: hard vacuum, unfiltered
+        ultraviolet, and a thermal cycle every ninety minutes. Flying the cells is the only
+        honest test.
+      </p>
+      <p>
+        It also closes a loop that very few laboratories can close at all. The same
+        autonomous printing infrastructure that makes a cell on a roll-to-roll line makes the
+        cell that goes up, which means orbital performance data returns to the optimiser that
+        chose the formulation.
+      </p>
+      <p class="muted">
+        <em>Mission details, launch date, payload description and performance data to be
+        added once cleared for release. [to confirm]</em>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="education">
+  <div class="container research-pillar">
+    <div class="research-pillar__meta">
+      <p class="pillar-num pillar-num--alt">Parallel track</p>
+      <h2>AI for materials education</h2>
+    </div>
+    <div class="research-pillar__body">
+      <p>
+        Running alongside the SDL programme is a teaching-impact track on AI in higher education, designed
+        with the same rigour as our materials research. <strong>Professor LEODAR</strong>, a retrieval-augmented
+        teaching assistant for MS0003 (Data Science &amp; AI), logged 12,334 interactions from 154 students
+        in a single semester, with 97.1% reporting positive experiences. The evaluation was published in the
+        <em>Journal of Chemical Education</em> (2025).
+      </p>
+      <p>
+        The underlying <strong>NALA Builder</strong> technology has been licensed and now powers
+        <em>Project NALA</em>, an institution-wide AI learning-assistant initiative deployed across nine
+        NTU schools with 40+ trained faculty. Coverage in the Straits Times, Times Higher Education, and
+        a BBC StoryWorks / AWS feature has brought the pedagogical approach to international audiences,
+        and the work received the 2024 <strong>Global MOOC Alliance Award</strong> for AI in Education.
+      </p>
+      <p class="press__heading"><strong>In the press</strong></p>
+      <ul class="press-list">
+        <li><a href="https://www.straitstimes.com/tech/more-ai-chatbots-for-ntu-nus-to-answer-questions-boost-efficiency-and-cut-errors" rel="noopener">More AI chatbots for NTU, NUS to answer questions, boost efficiency and cut errors</a>, <em>The Straits Times</em></li>
+        <li><a href="https://www.straitstimes.com/business/all-in-a-day-s-work-for-ai-from-the-classroom-to-the-studio" rel="noopener">All in a day's work for AI — from the classroom to the studio</a>, <em>The Straits Times</em></li>
+        <li><a href="https://www.timeshighereducation.com/campus/when-use-ai-professor-and-why-you-might-not-need-one" rel="noopener">When to use an AI professor (and why you might not need one)</a>, <em>Times Higher Education</em></li>
+        <li><a href="https://www.bbc.com/storyworks/integrity-in-innovation-dm/across-the-spectrum-how-ai-can-benefit-us-all" rel="noopener">Across the spectrum: how AI can benefit us all</a>, <em>BBC StoryWorks</em></li>
+        <li><a href="https://aws.amazon.com/solutions/case-studies/generative-ai-ntu/" rel="noopener">NTU generative-AI case study</a>, <em>AWS</em></li>
+        <li><a href="https://www.channelnewsasia.com/today/ground-up/ai-university-professors-students-grading-5316581" rel="noopener">AI for university professors, students and grading</a>, <em>Channel News Asia</em></li>
+        <li><a href="https://mooc.global/gma-secretariat/announcement-of-winners-for-2024-gma-awards/" rel="noopener">2024 Global MOOC Alliance Awards, winners announcement</a>, <em>Global MOOC Alliance</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <p class="section__eyebrow">Active projects</p>
+      <h2>What the lab is working on</h2>
+    </div>
+    <ul class="grants">
+      <li><strong>HYDRA</strong>: physics-constrained autonomous hydrometallurgy for critical metal recovery</li>
+      <li><strong>LuminAI</strong>: accelerating ternary organic solar cell innovation with self-driving labs</li>
+      <li><strong>Cultivated meat scaffolding</strong>: digital twin for engineering organoleptic properties</li>
+      <li><strong>Carbon-based printable electrodes</strong>: for low-cost, high-performance perovskite solar cells</li>
+      <li><strong>Flexible R2R printed solar cells</strong>: sustainable, next-generation photovoltaics</li>
+      <li><strong>Ternary non-fullerene acceptors</strong>: development and optimisation</li>
+      <li><strong>Polymer intumescent coatings</strong>: for rooftop photovoltaics on legacy roofing</li>
+      <li><strong>Flexible OPV interlayer engineering</strong>: multi-component organic photovoltaics</li>
+    </ul>
+  </div>
+</section>
+</main><footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <p class="site-footer__name">NGenuity Lab</p>
+      <p class="site-footer__tagline">Self-driving labs for materials science</p>
+      <a class="site-footer__ntu" href="https://www.ntu.edu.sg/" rel="noopener" aria-label="Nanyang Technological University">
+        <img src="/img/ntu-logo_hu_6838aa42806eb6ad.png" alt="Nanyang Technological University" width="300" height="108" loading="lazy" decoding="async">
+      </a>
+    </div>
+    <div>
+      <h2 class="site-footer__heading">Get in touch</h2>
+      <ul class="site-footer__list">
+        <li><a href="/join/"><strong>Join us: open positions</strong></a></li><li><a href="https://scholar.google.com/citations?user=3BFrXjMAAAAJ" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://heimdallsdl.netlify.app/" target="_blank" rel="noopener">HEIMDALL open hardware</a></li><li><a href="mailto:leonard.ngwt@ntu.edu.sg">leonard.ngwt@ntu.edu.sg</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-footer__meta">
+    <p>&copy; 2026 NGenuity Lab · NTU School of Materials Science &amp; Engineering</p>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox__close" type="button" aria-label="Close image viewer">×</button>
+  <figure class="lightbox__figure">
+    <img class="lightbox__img" src="" alt="">
+    <figcaption class="lightbox__caption"></figcaption>
+  </figure>
+</div>
+<script>
+(() => {
+  const lb = document.getElementById('lightbox');
+  if (!lb) return;
+  const img = lb.querySelector('.lightbox__img');
+  const cap = lb.querySelector('.lightbox__caption');
+  const closeBtn = lb.querySelector('.lightbox__close');
+  let lastFocus = null;
+
+  const open = (src, alt) => {
+    img.src = src;
+    img.alt = alt || '';
+    cap.textContent = alt || '';
+    lb.hidden = false;
+    requestAnimationFrame(() => lb.classList.add('is-open'));
+    document.body.style.overflow = 'hidden';
+    lastFocus = document.activeElement;
+    closeBtn.focus();
+  };
+  const close = () => {
+    lb.classList.remove('is-open');
+    setTimeout(() => {
+      lb.hidden = true;
+      img.src = '';
+      document.body.style.overflow = '';
+      if (lastFocus) lastFocus.focus();
+    }, 200);
+  };
+
+  document.addEventListener('click', (e) => {
+    const trigger = e.target.closest('.lightbox-trigger');
+    if (trigger) {
+      e.preventDefault();
+      open(trigger.dataset.src, trigger.dataset.alt);
+      return;
+    }
+    if (e.target === lb || e.target === closeBtn || e.target.closest('.lightbox__close')) {
+      close();
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !lb.hidden) close();
+  });
+})();
+</script>
+<script>
+
+
+(() => {
+  const vids = document.querySelectorAll('video[data-loop]');
+  if (!vids.length) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.play().catch(() => {}); }
+      else { e.target.pause(); }
+    });
+  }, { rootMargin: '200px 0px' });
+  vids.forEach((v) => io.observe(v));
+})();
+</script>
+<script>
+
+
+(() => {
+  const box = document.querySelector('.panel-labels');
+  if (!box) return;
+  const video = box.parentElement.querySelector('video');
+  let A; try { A = JSON.parse(box.dataset.anchors); } catch (e) { return; }
+  const labels = [...box.querySelectorAll('.panel-label')];
+  const FPS = 20, FIRST = 0.3, STEP = 0.45, CLEAR = 5.6;
+  let raf = 0;
+  const tick = () => {
+    const t = video.currentTime;
+    const row = A[Math.floor(t * FPS) % A.length];
+    labels.forEach((el, i) => {
+      el.style.left = row[2 * i] + '%';
+      el.style.top = row[2 * i + 1] + '%';
+      el.classList.toggle('is-out', t >= FIRST + STEP * i && t < CLEAR);
+    });
+    raf = requestAnimationFrame(tick);
+  };
+  video.addEventListener('playing', () => { box.classList.add('is-live'); cancelAnimationFrame(raf); tick(); });
+  video.addEventListener('pause', () => cancelAnimationFrame(raf));
+})();
+</script>
+<script>
+
+
+(() => {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  document.querySelectorAll('[data-reel]').forEach((reel) => {
+    const shots = [...reel.querySelectorAll('.reel__shot')];
+    const cap = reel.querySelector('figcaption');
+    if (shots.length < 2) return;
+    let i = 0, timer = 0;
+    const step = () => {
+      shots[i].classList.remove('is-on');
+      i = (i + 1) % shots.length;
+      shots[i].classList.add('is-on');
+      if (cap) cap.textContent = shots[i].dataset.caption;
+    };
+    new IntersectionObserver(([e]) => {
+      clearInterval(timer);
+      reel.classList.toggle('is-playing', e.isIntersecting);
+      if (e.isIntersecting) timer = setInterval(step, 4500);
+    }, { threshold: 0.35 }).observe(reel);
+  });
+  const targets = document.querySelectorAll('main .reel, main .research-figure, main .instrument, main .paradigm, main .concept, main .banner, main .team-photo, main .research-pillar__meta, main .person, main .card');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  targets.forEach((t, n) => { t.classList.add('rise'); t.style.transitionDelay = (n % 5) * 70 + 'ms'; io.observe(t); });
+})();
+</script>
+<script>
+ 
+(() => {
+  const v = document.querySelector('[data-venn]');
+  if (!v || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  v.classList.add('is-waiting');
+  new IntersectionObserver(([e], io) => {
+    if (e.isIntersecting) { v.classList.replace('is-waiting', 'is-playing'); io.disconnect(); }
+  }, { threshold: 0.4 }).observe(v);
+})();
+</script>
+</body>
+</html>
